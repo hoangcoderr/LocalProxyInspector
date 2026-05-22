@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>LocalProxyInspector</AssemblyName>
+    <RootNamespace>LocalProxyInspector</RootNamespace>
+    <Product>LocalProxyInspector</Product>
+    <Company>LocalProxyInspector Team</Company>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Description>Local HTTP/HTTPS proxy inspector and debugger for development.</Description>
+    <Copyright>Copyright (c) LocalProxyInspector Team</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FastColoredTextBox.Net6" Version="1.0.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="Titanium.Web.Proxy" Version="3.2.0" />
+  </ItemGroup>
+
+</Project>

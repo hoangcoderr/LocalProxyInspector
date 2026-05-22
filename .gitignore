@@ -1,0 +1,24 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Logs and temp artifacts
+*.log
+*.tmp
+*.cache
+*.pid
+
+# Generated runtime files
+*.pfx
+requests.json
